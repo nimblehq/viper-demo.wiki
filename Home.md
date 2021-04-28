@@ -16,11 +16,27 @@ The VIPER provides:
 
 ![Parts of a VIPER module](https://github.com/nimblehq/viper/blob/assets/documentation/viper-parts.jpg)
 
-- **Interactor**: contains the business logic as specified by a use case.
-- **Presenter**: contains view logic for preparing content for display (as received from the Interactor) and for reacting to user inputs (by requesting new data from the Interactor).
-- **View(Controller)**: displays what it is told to by the Presenter and relays user input back to the Presenter.
-- **Router**: contains navigation logic for describing which screens are shown in which order.
-- **Entity**: contains basic model objects used by the Interactor.
+## Interactor
+
+An interactor contains the business logic as specified by **use cases**.
+
+## Presenter
+
+A presenter contains view logic for preparing content for display by translating business models into view models (as received from the Interactor) and for reacting to user inputs (by requesting new data from the Interactor).
+
+A presenter can connect with multiple interactors.
+
+## View(Controller)
+
+A view(controller) displays what it is told to by the Presenter and relays user input back to the Presenter. View build and update the UI. This includes laying out UI components, handing user interaction, filling UI components with view models, and animations.
+
+## Router
+
+A router contains navigation logic for describing which screens are shown in which order.
+
+## Entity
+
+An entity contains basic model objects used by the Interactor.
 
 # How we work with a VIPER module
 
