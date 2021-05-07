@@ -9,4 +9,3 @@ Once you've finished the home page, learn the VIPER by running through the tutor
 * [[Tutorial 4]] - Deep Links
 * [[Tutorial 5]] - Form
 * [[Tutorial 5]] - Testing
-* [[Tutorial - Legacy]]
