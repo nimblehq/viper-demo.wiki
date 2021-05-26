@@ -6,7 +6,7 @@ Nimble iOS developers have created Xcode templates to generate VIPER scaffolding
 
 To install the Xcode templates, run the `[install.sh](http://install.sh)` shell script in [tooling](https://github.com/nimblehq/viper-demo/tree/master/tooling) folder to copy the templates to the Xcode templates folder. After running the install.sh file, when adding a new file in Xcode, the VIPER group will show up.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4978ed00-65c0-4745-9a2f-869fd80145ff/Screen_Shot_2021-05-26_at_00.53.04.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4978ed00-65c0-4745-9a2f-869fd80145ff/Screen_Shot_2021-05-26_at_00.53.04.png)
+![VIPER templates](https://github.com/nimblehq/viper-demo/blob/assets/documentation/viper-templates.png?raw=true)
 
 ## Generating VIPER Classes
 
@@ -26,9 +26,9 @@ In some cases, a VIPER module can reuse a defined Interactor, so we don't need t
 
 We also put _[Sourcery](https://github.com/krzysztofzablocki/Sourcery) Annotation for protocols_ as default when generating VIPER scaffolding.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/127c4e57-0947-4253-bcc6-ed2893577aed/Screen_Shot_2021-05-26_at_00.47.38.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/127c4e57-0947-4253-bcc6-ed2893577aed/Screen_Shot_2021-05-26_at_00.47.38.png)
+![VIPER module templates](https://github.com/nimblehq/viper-demo/blob/assets/documentation/module-templates.png?raw=true)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/43d007ac-c9bd-438f-9bc0-cf892bb3c913/Screen_Shot_2021-05-26_at_00.47.57.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/43d007ac-c9bd-438f-9bc0-cf892bb3c913/Screen_Shot_2021-05-26_at_00.47.57.png)
+![Interactor templates](https://github.com/nimblehq/viper-demo/blob/assets/documentation/interactor-templates.png?raw=true)
 
 ## Generating VIPER Spec Classes
 
