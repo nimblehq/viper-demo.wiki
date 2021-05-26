@@ -18,7 +18,7 @@ The VIPER provides:
 
 ## Interactor
 
-An interactor contains the business logic as specified by **a single use case**.
+An interactor contains the business logic as specified by **a use case**.
 
 ## Presenter
 
