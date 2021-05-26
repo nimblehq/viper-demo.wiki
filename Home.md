@@ -48,7 +48,7 @@ An entity contains basic model objects used by the Interactor.
 
 # VIPER Tooling
 
-Code generation: IDE plugins for creating a new VIPER module and accompanying tests.
+Code generation: [Xcode Templates](https://github.com/nimblehq/viper-demo/tree/master/tooling) for creating a new VIPER module and accompanying tests.
 
 # Where to Go From Here
 
