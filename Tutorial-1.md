@@ -10,7 +10,7 @@ This tutorial is for iOS developers who already know how to develop an iOS appli
 
 This tutorial aims to understand the parts of a VIPER module and how they interact and communicate. At the end of this tutorial, we should have an app that launches into a login screen where the user can type in email, password, and tap on a login button. Tapping the button should then show an alert with the message "Login Successful!".
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6db187cf-7c12-4f8a-a6d2-91dcad232660/Screen_Shot_2021-05-26_at_22.26.51.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6db187cf-7c12-4f8a-a6d2-91dcad232660/Screen_Shot_2021-05-26_at_22.26.51.png)
+<img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-login.png?raw=true" alt="VIPER module templates" width="400"/>
 
 ## Prerequisites
 
@@ -44,27 +44,27 @@ Normally, we will create a VIPER module based on a screen. You can follow these 
 1. Create a group `Login` in the `Modules` group
 2. Select the `New File...` menu item on the Login group.
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bb48fdec-4221-4d2d-afb9-c3c95ce9ee48/Screen_Shot_2021-05-26_at_10.37.07.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bb48fdec-4221-4d2d-afb9-c3c95ce9ee48/Screen_Shot_2021-05-26_at_10.37.07.png)
+    <img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-newfile-viper.png?raw=true" alt="VIPER module templates" width="400"/>
 
 3. Select the `VIPER Module Compact` templates
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/856703ed-37f6-48ed-802f-50c8965898ab/Screen_Shot_2021-05-26_at_10.38.00.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/856703ed-37f6-48ed-802f-50c8965898ab/Screen_Shot_2021-05-26_at_10.38.00.png)
+    <img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-module-compact.png?raw=true" alt="VIPER module templates" width="400"/>
 
 4. Name the new VIPER `Login` and please ignore about *Sourcery Annotation for protocols*
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/81e14189-f00c-4403-94a2-45eb0bdd229d/Screen_Shot_2021-05-26_at_10.39.48.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/81e14189-f00c-4403-94a2-45eb0bdd229d/Screen_Shot_2021-05-26_at_10.39.48.png)
+    <img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-module-name.png?raw=true" alt="VIPER module templates" width="400"/>
 
 5. Press `Create` to create files and make sure they are saved into the `Login` folder.
 
 ### Understanding VIPER module
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4ef393a8-6e59-4a41-b27f-c614e32da816/Blank_diagram-2.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4ef393a8-6e59-4a41-b27f-c614e32da816/Blank_diagram-2.png)
+<img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-viper.png?raw=true" alt="VIPER module templates" width="400"/>
 
 We have generated all the classes for the `Login` module except Interactor. We need to define all use cases that the module will apply, the add Interactor based on a use case into the module.
 
 With the login screen, we have one use case, it's `login` action.
 
-We create an `Interactor` based on the login use case, same as creating a VIPER module. You can follow these steps:
+We create an `Interactor` based on the login use case, the same as creating a VIPER module. You can follow these steps:
 
 1. Select the `New File...` menu item on the Interactors group.
 2. Select the `VIPER Interactor` templates.
@@ -168,7 +168,7 @@ Below is the UI we want to build, we will need to modify the LoginViewController
 
 Please check the function `configure()` to configure the layout and views for the view controller.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6db187cf-7c12-4f8a-a6d2-91dcad232660/Screen_Shot_2021-05-26_at_22.26.51.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6db187cf-7c12-4f8a-a6d2-91dcad232660/Screen_Shot_2021-05-26_at_22.26.51.png)
+<img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-login.png?raw=true" alt="VIPER module templates" width="400"/>
 
 After setup, we need to define the function `loginButtonDidTap(email: String, pass: String)` in the protocol `LoginViewOutput` to hook up our view controller to call the ouput when the login button is pressed.
 
