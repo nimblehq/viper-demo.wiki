@@ -6,6 +6,7 @@ Once you've finished the home page, learn the VIPER by running through the tutor
 * [[Tutorial 1]] - Login module
 * [[Tutorial 2]] - Login and logout
 * [[Tutorial 3]] - Show List and Detail
-* [[Tutorial 4]] - Deep Links
-* [[Tutorial 5]] - Form
-* [[Tutorial 5]] - Testing
+* [[Tutorial 4]] - TabBar
+* [[Tutorial 5]] - Deep Links
+* [[Tutorial 6]] - Form
+* [[Tutorial 7]] - Testing
