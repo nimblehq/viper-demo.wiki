@@ -58,11 +58,11 @@ Normally, we will create a VIPER module based on a screen. You can follow these 
 
 ### Understanding VIPER module
 
-<img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-viper.png?raw=true" alt="VIPER module templates" width="400"/>
+<img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-viper.png?raw=true" alt="VIPER module templates"/>
 
 We have generated all the classes for the `Login` module except Interactor. We need to define all use cases that the module will apply, the add Interactor based on a use case into the module.
 
-With the login screen, we have one use case, it's `login` action.
+We have one use case with the login screen, and it's the `login` action.
 
 We create an `Interactor` based on the login use case, the same as creating a VIPER module. You can follow these steps:
 
@@ -73,8 +73,8 @@ We create an `Interactor` based on the login use case, the same as creating a VI
 
 Now we have all the needed classes for the Login screen:
 
-- The `LoginInteractor` conforms to `LoginInteractorInput` to implement the business logic of the use case and uses `LoginInteractorOutput` protocol to communicate with Presenter.
-- The `LoginRouter` conforms to `LoginRouterInput` to implement the router logic to navigate to another module. We will not navigate to another screen in this tutorial, so we don't care this class.
+- The `LoginInteractor` conforms to `LoginInteractorInput` to implement the business logic of the use case and uses `LoginInteractorOutput` protocol to communicate with the Presenter.
+- The `LoginRouter` conforms to `LoginRouterInput` to implement the router logic to navigate to another module. We will not navigate to another screen in this tutorial, so we don't care about this class.
 - The `LoginPresenter` use the `LoginViewInput` protocol to communicate with `LoginViewComtroller`.
 - The `LoginViewController` uses `LoginViewOutput` protocol to communicate with Presenter.
 - The `LoginModule` is a wrapper, that contains all parts of VIPER modules: View, Presenter, Router, Interactor.
@@ -123,7 +123,7 @@ extension LoginInteractor: LoginInteractorInput {
 }
 ```
 
-After implementing the `LoginInteractor`, we need to connect it with the `LoginModule`
+After implementing the `LoginInteractor`, we need to connect it with the `LoginModule`.
 
 1. Add `LoginInteractor` into `LoginPresenter`
 
@@ -143,22 +143,22 @@ final class LoginPresenter {
 
 2. Add `LoginInteractor` into `LoginModule`
 
-    ```swift
-    final class LoginModule {
+```swift
+final class LoginModule {
 
-    		...
-        let loginInteractor: LoginInteractor
-    		...
+...
+    let loginInteractor: LoginInteractor
+...
 
-        init() {
-            loginInteractor = LoginInteractor()
-            ...
-            presenter = LoginPresenter(router: router, loginInteractor: loginInteractor)
-    			...
-            loginInteractor.output = presenter
-        }
+    init() {
+        loginInteractor = LoginInteractor()
+    ...
+        presenter = LoginPresenter(router: router, loginInteractor: loginInteractor)
+    ...
+        loginInteractor.output = presenter
     }
-    ```
+}
+```
 
 Now we can use `LoginInteractor` into `LoginPresenter`.
 
@@ -170,13 +170,13 @@ Please check the function `configure()` to configure the layout and views for th
 
 <img src="https://github.com/nimblehq/viper-demo/blob/assets/documentation/tutorials/tutorial1-login.png?raw=true" alt="VIPER module templates" width="400"/>
 
-After setup, we need to define the function `loginButtonDidTap(email: String, pass: String)` in the protocol `LoginViewOutput` to hook up our view controller to call the ouput when the login button is pressed.
+After setup, we need to define the function `loginButtonDidTap(email: String, pass: String)` in the protocol `LoginViewOutput` to hook up our view controller to call the output when the login button is pressed.
 
 ```swift
 @objc private func loginButtonDidTap() {
-		let email = emailField.text ?? ""
-		let pass = passField.text ?? ""
-		output?.loginButtonDidTap(email: email, pass: pass)
+    let email = emailField.text ?? ""
+    let pass = passField.text ?? ""
+    output?.loginButtonDidTap(email: email, pass: pass)
 }
 ```
 
@@ -186,7 +186,7 @@ The `LoginPresenter` conforms the protocol `LoginViewOutput`, we will implement 
 
 ```swift
 func loginButtonDidTap(email: String, pass: String) {
-		loginInteractor.login(email: email, pass: pass)
+    loginInteractor.login(email: email, pass: pass)
 }
 ```
 
@@ -196,6 +196,6 @@ The `LoginPresenter` also conforms the protocol `LoginInteractorOutput`, that is
 
 Congratulations! You have just created your first VIPER module. If you build and run our project now, you will see the login screen with the login button.
 
-After input email `admin@admin.admin` and password `admin` and tapping the login button, you'll see the alert with message `"Login Successful!"`
+After input email `admin@admin.admin` and password `admin` and tapping the login button, you'll see the alert with the message `"Login Successful!"`
 
-You can find the source files [here](https://github.com/nimblehq/viper-demo/tutorials/tutorial1). Follow the `README.md` to install and open the project to check the final code from our team.
+You can find the source files [here](https://github.com/nimblehq/viper-demo/tree/master/tutorials/tutorial1). Follow the `README.md` to install and open the project to check the final code from our team.
